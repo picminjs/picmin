@@ -1,0 +1,66 @@
+{
+  "name": "picmin",
+  "version": "1.0.0",
+  "description": "Fast image compression CLI with AVIF, WebP, GIF, SVG support, watch mode, dry-run, plugins, worker pool, and more.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "bin": {
+    "picmin": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "mocha",
+    "test:watch": "mocha --watch",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "image",
+    "compressor",
+    "optimization",
+    "performance",
+    "cli",
+    "image-compression",
+    "webp",
+    "avif",
+    "jpeg",
+    "png",
+    "gif",
+    "svg",
+    "mozjpeg",
+    "batch-processing",
+    "sharp",
+    "resize",
+    "crop",
+    "watch",
+    "dry-run",
+    "plugins"
+  ],
+  "author": "picminjs contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/picminjs/picmin.git"
+  },
+  "homepage": "https://github.com/picminjs/picmin#readme",
+  "bugs": {
+    "url": "https://github.com/picminjs/picmin/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "readme.md",
+    "license"
+  ],
+  "dependencies": {
+    "commander": "^12.1.0",
+    "glob": "^10.3.10",
+    "sharp": "^0.33.5",
+    "svgo": "^3.3.2"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2"
+  }
+}

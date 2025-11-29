@@ -1,0 +1,55 @@
+# Test files
+test/
+*.test.js
+*.spec.js
+benchmarks/
+
+# Development files
+.github/
+.vscode/
+.idea/
+
+# Documentation (keep readme and license)
+contributing.md
+CODE_OF_CONDUCT.md
+SECURITY.md
+changelog.md
+
+# Config files
+.editorconfig
+.nvmrc
+.eslintrc*
+.prettierrc*
+.prettierignore
+
+# Git files
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.travis.yml
+.gitlab-ci.yml
+circle.yml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+test-all-features.js
+**/test-output/
+**/output/
+
+# Examples (not needed in npm package)
+examples/

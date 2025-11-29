@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+
+# Test outputs
+test-output/
+**/test-output/
+**/output/
+*.test-output
+test-all-features.js
+
+# Benchmark test images (user-provided)
+IMG_*.JPG
+IMG_*.jpg
+benchmarks/batch-input/
+benchmarks/batch-output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.tgz
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Generated previews (from tests/examples)
+previews/
